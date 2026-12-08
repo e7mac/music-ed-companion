@@ -6,7 +6,10 @@
   // here (served at "/") and on GitHub Pages (served at "/music-ed-companion/").
   "name": "music-ed-companion",
   "compatibility_date": "2025-05-01",
+  "main": "src/worker.ts",
   "assets": {
-    "directory": "./dist"
+    "directory": "./dist",
+    "binding": "ASSETS",
+    "run_worker_first": true
   }
 }
